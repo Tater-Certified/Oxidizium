@@ -3,7 +3,7 @@ import java.nio.file.StandardCopyOption
 import java.security.MessageDigest
 
 plugins {
-    id 'net.fabricmc.fabric-loom' version '1.17-SNAPSHOT' apply false
+    id 'net.fabricmc.fabric-loom' version '1.20-SNAPSHOT' apply false
 }
 
 subprojects {
