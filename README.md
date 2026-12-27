@@ -44,7 +44,7 @@ If it finds an exact match, HotSpot can inline it into the Java caller. On other
 platforms or when the compiled code doesn't match, it calls the original Rust function.
 
 #### Usage
-For Minecraft 26.3, use **HotSpot JDK 25** and install only the `oxidizium-nalim` variant.
+Use **HotSpot JDK 25** and install only the `oxidizium-nalim` variant of the Oxidizium mod.
 You do not need a separate Nalim mod or `-javaagent`. Add these JVM arguments to your launcher
 or server startup command (before `-jar`):
 
