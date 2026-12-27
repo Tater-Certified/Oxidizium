@@ -119,42 +119,6 @@ public int native_ceil_1() {
 }
 
 @Benchmark
-public int clamp() {
-    return Mth.clamp(10, 10, 10);
-}
-@Benchmark
-public int native_clamp() {
-    return NATIVE.clamp_int(10, 10, 10);
-}
-
-@Benchmark
-public long clamp_1() {
-    return Mth.clamp(100L, 100L, 100L);
-}
-@Benchmark
-public long native_clamp_1() {
-    return NATIVE.clamp_long(100L, 100L, 100L);
-}
-
-@Benchmark
-public float clamp_2() {
-    return Mth.clamp(0.25F, 0.25F, 0.25F);
-}
-@Benchmark
-public float native_clamp_2() {
-    return NATIVE.clamp_float(0.25F, 0.25F, 0.25F);
-}
-
-@Benchmark
-public double clamp_3() {
-    return Mth.clamp(100.5, 100.5, 100.5);
-}
-@Benchmark
-public double native_clamp_3() {
-    return NATIVE.clamp_double(100.5, 100.5, 100.5);
-}
-
-@Benchmark
 public float absMax() {
     return Mth.absMax(0.25F, 0.25F);
 }

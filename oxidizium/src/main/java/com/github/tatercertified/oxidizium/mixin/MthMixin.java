@@ -143,6 +143,7 @@ public class MthMixin {
      * @reason Implement in Rust
      */
     // @Config(name = "int clamp")
+    @IfMinecraftVersion(maxVersion = "26.3")
     @Overwrite
     public static int clamp(int value, @Min int min, @Max int max) {
         return NATIVE.clamp_int(value, min, max);
@@ -153,7 +154,7 @@ public class MthMixin {
      * @reason Implement in Rust
      */
     // @Config(name = "long clamp")
-    @IfMinecraftVersion(minVersion = "1.20.2")
+    @IfMinecraftVersion(minVersion = "1.20.2", maxVersion = "26.3")
     @Overwrite
     public static long clamp(long value, @Min long min, @Max long max) {
         return NATIVE.clamp_long(value, min, max);
@@ -164,6 +165,7 @@ public class MthMixin {
      * @reason Implement in Rust
      */
     // @Config(name = "float clamp")
+    @IfMinecraftVersion(maxVersion = "26.3")
     @Overwrite
     public static float clamp(float value, @Min float min, @Max float max) {
         return NATIVE.clamp_float(value, min, max);
@@ -174,6 +176,7 @@ public class MthMixin {
      * @reason Implement in Rust
      */
     // @Config(name = "double clamp")
+    @IfMinecraftVersion(maxVersion = "26.3")
     @Overwrite
     public static double clamp(double value, @Min double min, @Max double max) {
         return NATIVE.clamp_double(value, min, max);
