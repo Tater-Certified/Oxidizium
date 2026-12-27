@@ -55,9 +55,10 @@ java {
 }
 
 jar {
-    from("LICENSE") {
-        rename { "${it}_${project.archives_base_name}" }
+    from("LICENSE.txt") {
+        rename { "LICENSE-Oxidizium-Nalim-GPLv3.txt" }
     }
+    from("libs/LICENSE-Nalim.txt")
     from({
         def f = project.file('libs/nalim.jar')
         f.exists() ? zipTree(f) : files()
