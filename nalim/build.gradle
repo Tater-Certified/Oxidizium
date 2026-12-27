@@ -17,7 +17,6 @@ dependencies {
 
     def nalimJar = files("libs/nalim.jar")
     implementation nalimJar
-    include nalimJar
 }
 
 def targetJavaVersion = 17
@@ -59,4 +58,11 @@ jar {
     from("LICENSE") {
         rename { "${it}_${project.archives_base_name}" }
     }
+    from({
+        def f = project.file('libs/nalim.jar')
+        f.exists() ? zipTree(f) : files()
+    }) {
+        exclude 'META-INF/*.SF', 'META-INF/*.DSA', 'META-INF/*.RSA', 'META-INF/MANIFEST.MF'
+    }
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
 }
